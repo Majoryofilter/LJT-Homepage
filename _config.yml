@@ -18,6 +18,10 @@ author:
   github: "Vicent0205"
   twitter: "junteng88716710"
 
+include:
+  - _pages
+  - files
+
 markdown: kramdown
 highlighter: rouge
 
